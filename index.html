@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8fbff">
+
+    <title>Для тебя 🤍</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <script src="js/script.js" defer></script>
+    <script src="js/snow.js" defer></script>
+    <script src="js/gallery.js" defer></script>
+    <script src="js/interactions.js" defer></script>
+</head>
+<body>
+
+    <div class="snow-container" id="snow"></div>
+    <div class="cursor-sparkles" id="sparkles"></div>
+
+    <!-- INTRO -->
+
+    <section class="intro" id="intro">
+
+        <div class="intro-content">
+
+            <div class="envelope" id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter">
+                    <span>Для тебя</span>
+                    <span class="letter-heart">♡</span>
+                </div>
+
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+
+            </div>
+
+            <h1 class="intro-title">У тебя есть письмо 🤍</h1>
+
+            <p class="intro-description">
+                Один маленький новогодний сюрприз...
+            </p>
+
+            <button class="open-envelope" id="openEnvelope">
+                Открыть письмо
+                <span>♡</span>
+            </button>
+
+        </div>
+
+        <div class="intro-decoration decoration-left">❄</div>
+        <div class="intro-decoration decoration-right">✧</div>
+
+    </section>
+
+    <!-- MAIN WEBSITE -->
+
+    <div class="website" id="website">
+
+        <header class="header">
+
+            <a href="#home" class="logo">With love ♡</a>
+
+            <nav class="navigation">
+                <a href="#home">Главная</a>
+                <a href="#memories">Воспоминания</a>
+                <a href="#surprise">Сюрприз</a>
+            </nav>
+
+            <span class="header-year">2027</span>
+
+        </header>
+
+        <main>
+
+            <!-- HERO -->
+
+            <section class="hero" id="home">
+
+                <div class="hero-content reveal">
+                    <h1>
+                        С Новым годом!
+                        <span>♡</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        С новым годом тебя котёночек я тебя безумно безумно люблю!❤️❤️❤️
+                        желаю тебе счастья, здоровья, хорошего мяучного настроения,
+                        хочу чтобы у нас всё всегда было хорошо хорошо, я буду всегда рядом моя любимая Принцесска
+                    </p>
+
+                    <button class="main-button" id="toMemories">
+                        Наши воспоминания
+                        <span>↓</span>
+                    </button>
+
+                </div>
+
+                <!-- CHRISTMAS TREE -->
+
+                <div class="tree-wrapper reveal">
+
+                    <div class="tree-star">✦</div>
+
+                    <div class="tree" id="tree">
+
+                        <div class="tree-layer layer-one"></div>
+                        <div class="tree-layer layer-two"></div>
+                        <div class="tree-layer layer-three"></div>
+
+                        <div class="tree-trunk"></div>
+
+                        <button class="tree-ball ball-one" aria-label="Игрушка"></button>
+                        <button class="tree-ball ball-two" aria-label="Игрушка"></button>
+                        <button class="tree-ball ball-three" aria-label="Игрушка"></button>
+                        <button class="tree-ball ball-four" aria-label="Игрушка"></button>
+                        <button class="tree-ball ball-five" aria-label="Игрушка"></button>
+                        <button class="tree-ball ball-six" aria-label="Игрушка"></button>
+                        <button class="tree-ball ball-seven" aria-label="Игрушка"></button>
+
+                    </div>
+
+                    <div class="tree-shadow"></div>
+
+                    <button class="lights-button" id="lightsButton">
+                        ✨ Включить гирлянду
+                    </button>
+
+                </div>
+
+                <div class="scroll-indicator">
+                    <span>Листай ниже</span>
+                    <span>↓</span>
+                </div>
+
+            </section>
+
+            <!-- MEMORIES -->
+
+            <section class="memories" id="memories">
+
+                <div class="section-heading reveal">
+
+                    <span class="subtitle">OUR LITTLE STORY</span>
+
+                    <h2>Наши воспоминания</h2>
+
+                    <p>
+                        Это одни из тёплых кошачих моментов в этом году
+                    </p>
+
+                </div>
+
+                <div class="photos-grid">
+
+                    <article class="photo-card reveal">
+
+                        <button class="photo-frame" data-photo="0">
+                            <img src="./images/14 февраля.jpg" alt="Первое воспоминание">
+                            <span class="photo-zoom">⌕</span>
+                        </button>
+
+                        <h3>Тут мы с тобой мило отпраздновали день влюблённых котиков </h3>
+
+                        <p>я очень люблю отмечать этот день с тобой</p>
+
+                    </article>
+
+                    <article class="photo-card reveal">
+
+                        <button class="photo-frame" data-photo="1">
+                            <img src="./images/котя.jpg" alt="Второе воспоминание">
+                            <span class="photo-zoom">⌕</span>
+                        </button>
+
+                        <h3>Моя лапочка</h3>
+
+                        <p>тут ты! Моя самая любимая и дорогая кошечка</p>
+
+                    </article>
+
+                    <article class="photo-card reveal">
+
+                        <button class="photo-frame" data-photo="2">
+                            <img src="./images/мурчательный день.jpg" alt="Третье воспоминание">
+                            <span class="photo-zoom">⌕</span>
+                        </button>
+
+                        <h3>мурчательный день</h3>
+
+                        <p>Мне очень понравился этот день мы много говорили кушали и очень хорошо провели время/p>
+
+                    </article>
+
+                    <article class="photo-card reveal">
+
+                        <button class="photo-frame" data-photo="3">
+                            <img src="./images/кофе.jpg" alt="Четвёртое воспоминание">
+                            <span class="photo-zoom">⌕</span>
+                        </button>
+
+                        <h3>Раффффф</h3>
+
+                        <p>тут мы впервые попробовали кофе не своими руками мне было очень тепло и комфортно рядом с тобой</p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- PHOTO MODAL -->
+
+            <div class="photo-modal" id="photoModal">
+
+                <button class="modal-close" id="closeModal">×</button>
+
+                <button class="modal-arrow previous" id="previousPhoto">‹</button>
+
+                <div class="modal-content">
+
+                    <img src="" alt="Просмотр фотографии" id="modalImage">
+
+                    <h3 id="modalTitle"></h3>
+
+                    <p id="modalDescription"></p>
+
+                </div>
+
+                <button class="modal-arrow next" id="nextPhoto">›</button>
+
+            </div>
+
+            <!-- FINAL SECTION -->
+
+            <section class="final-section" id="surprise">
+
+                <div class="final-content reveal">
+
+                    <span class="subtitle">A LITTLE SURPRISE</span>
+
+                    <h2>Для тебя есть ещё кое-что...</h2>
+
+                    <p>
+                        ОТКРЫВАТЬ ЛАПКАМИ!
+                    </p>
+
+                    <div class="gift-wrapper">
+
+                        <button class="gift-box" id="giftBox" aria-label="Открыть подарок">
+
+                            <div class="gift-lid"></div>
+                            <div class="gift-body"></div>
+                            <div class="gift-ribbon ribbon-vertical"></div>
+                            <div class="gift-ribbon ribbon-horizontal"></div>
+
+                            <div class="gift-bow">
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                        </button>
+
+                    </div>
+
+                    <p class="gift-hint" id="giftHint">
+                        Нажми на подарок 🤍
+                    </p>
+
+                    <div class="secret-message" id="secretMessage">
+
+                        <span>♡</span>
+
+                        <h3>Самое главное</h3>
+                        Зайка я безумно сильно люблю тебя, ты самый дорогой мой котёночек я безумно счатьлив быть с тобой, отмечать 
+                        праздники с тобой, и просто мяукать вместе с тобой! очень сильно тебя люблю!!! слов нет чтоб описать то как сильно я тебя люблю
+                        <p>
+                            
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="final-decoration">❄</div>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Made with love <span>♡</span> 2027</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

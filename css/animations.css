@@ -1,0 +1,124 @@
+
+
+@keyframes snowfall {
+    0% {
+        transform: translate3d(0, -20px, 0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.9;
+    }
+
+    90% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translate3d(var(--drift), 110vh, 0) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(0);
+    }
+
+    50% {
+        transform: translateY(-20px) rotate(15deg);
+    }
+}
+
+
+@keyframes starGlow {
+    from {
+        text-shadow: 0 0 5px #e9d49b;
+        transform: scale(1);
+    }
+
+    to {
+        text-shadow: 0 0 25px #e9d49b;
+        transform: scale(1.2);
+    }
+}
+
+@keyframes ballGlow {
+    from {
+        filter: brightness(0.8);
+        box-shadow: 0 0 5px white;
+    }
+
+    to {
+        filter: brightness(1.5);
+        box-shadow: 0 0 20px #f5dfa6;
+    }
+}
+
+
+@keyframes sparkleOut {
+    0% {
+        transform: scale(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-35px) scale(1.5) rotate(90deg);
+        opacity: 0;
+    }
+}
+
+
+@keyframes giftShake {
+    0%, 100% {
+        transform: rotate(0);
+    }
+
+    25% {
+        transform: rotate(-5deg);
+    }
+
+    75% {
+        transform: rotate(5deg);
+    }
+}
+
+
+.reveal {
+    opacity: 0;
+    transform: translateY(45px);
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+@keyframes heartFloat {
+    0% {
+        opacity: 0;
+        transform: translateY(0) scale(0.5) rotate(-20deg);
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-120px) scale(1.5) rotate(25deg);
+    }
+}
+
+.floating-heart {
+    position: fixed;
+    z-index: 95;
+    pointer-events: none;
+    color: #d9aab7;
+    animation: heartFloat 2s ease-out forwards;
+}
